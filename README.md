@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./assets/readme-hero.svg" width="100%" alt="victims-under-avalanche — Project Banner" />
+</p>
+
 # Victims Under Avalanche — Detection Prototype
 
 ## Detailed Summary
