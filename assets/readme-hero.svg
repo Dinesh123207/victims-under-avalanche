@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-label="Avalanche Detection — Wokwi victim beacon, drone IMU module &amp; MATLAB signal-processing prototype">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a1510"/>
+      <stop offset="100%" stop-color="#132a1e"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#34d399"/>
+      <stop offset="100%" stop-color="#fbbf24"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="22%" cy="32%" r="48%">
+      <stop offset="0%" stop-color="rgba(52,211,153,0.18)"/>
+      <stop offset="100%" stop-color="#0a1510" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.15" fill="#94a3b8" fill-opacity="0.16"/>
+    </pattern>
+    <clipPath id="clip">
+      <rect x="0" y="0" width="1200" height="420" rx="20"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect x="0" y="0" width="1200" height="420" fill="url(#bg)"/>
+    <rect x="0" y="0" width="1200" height="420" fill="url(#dots)"/>
+    <rect x="0" y="0" width="1200" height="420" fill="url(#glow)"/>
+    <rect x="0" y="0" width="1200" height="5" fill="url(#bar)"/>
+
+    <!-- Category pill -->
+    <rect x="64" y="64" width="176" height="28" rx="14" fill="#34d399" fill-opacity="0.16" stroke="#34d399" stroke-opacity="0.55" stroke-width="1"/>
+    <circle cx="80" cy="78" r="4" fill="#34d399"/>
+    <text x="93" y="82.5" fill="#34d399" font-family="Consolas,Fira Code,ui-monospace,monospace" font-size="11.5" font-weight="700" letter-spacing="0.8">EMBEDDED &amp; MATLAB</text>
+
+    <!-- Title & subtitle -->
+    <text x="64" y="156" fill="#f8fafc" font-family="Segoe UI,Inter,system-ui,Arial,sans-serif" font-size="42" font-weight="800" letter-spacing="-0.6">Avalanche Detection</text>
+    <text x="64" y="212" fill="#cbd5e1" font-family="Segoe UI,Inter,system-ui,Arial,sans-serif" font-size="18.5" font-weight="400">Wokwi victim beacon, drone IMU module &amp; MATLAB signal-</text><text x="64" y="240" fill="#cbd5e1" font-family="Segoe UI,Inter,system-ui,Arial,sans-serif" font-size="18.5" font-weight="400">processing prototype</text>
+
+    <!-- Tech pills -->
+    <rect x="64" y="296" width="116" height="32" rx="16" fill="#0f172a" fill-opacity="0.82" stroke="#34d399" stroke-opacity="0.48" stroke-width="1.2"/><text x="122.0" y="316.5" text-anchor="middle" fill="#e2e8f0" font-family="Consolas,Fira Code,ui-monospace,monospace" font-size="12.5" font-weight="600">Arduino/C++</text><rect x="190" y="296" width="72" height="32" rx="16" fill="#0f172a" fill-opacity="0.82" stroke="#34d399" stroke-opacity="0.48" stroke-width="1.2"/><text x="226.0" y="316.5" text-anchor="middle" fill="#e2e8f0" font-family="Consolas,Fira Code,ui-monospace,monospace" font-size="12.5" font-weight="600">Wokwi</text><rect x="272" y="296" width="75" height="32" rx="16" fill="#0f172a" fill-opacity="0.82" stroke="#34d399" stroke-opacity="0.48" stroke-width="1.2"/><text x="309.5" y="316.5" text-anchor="middle" fill="#e2e8f0" font-family="Consolas,Fira Code,ui-monospace,monospace" font-size="12.5" font-weight="600">MATLAB</text><rect x="357" y="296" width="72" height="32" rx="16" fill="#0f172a" fill-opacity="0.82" stroke="#34d399" stroke-opacity="0.48" stroke-width="1.2"/><text x="393.0" y="316.5" text-anchor="middle" fill="#e2e8f0" font-family="Consolas,Fira Code,ui-monospace,monospace" font-size="12.5" font-weight="600">IMU</text>
+
+    <!-- Footer repo tag -->
+    <text x="64" y="384" fill="#64748b" font-family="Consolas,Fira Code,ui-monospace,monospace" font-size="12.5">github.com/Dinesh123207/victims-under-avalanche</text>
+
+    <!-- Right-side bespoke motif -->
+    
+    <g transform="translate(768,58)">
+      <rect x="0" y="0" width="380" height="304" rx="18" fill="#091612" fill-opacity="0.72" stroke="#34d399" stroke-opacity="0.35" stroke-width="1.5"/>
+      <rect x="118" y="68" width="10" height="22" rx="2" fill="#fbbf24"/><rect x="118" y="214" width="10" height="22" rx="2" fill="#fbbf24"/><rect x="142" y="68" width="10" height="22" rx="2" fill="#fbbf24"/><rect x="142" y="214" width="10" height="22" rx="2" fill="#fbbf24"/><rect x="166" y="68" width="10" height="22" rx="2" fill="#fbbf24"/><rect x="166" y="214" width="10" height="22" rx="2" fill="#fbbf24"/><rect x="190" y="68" width="10" height="22" rx="2" fill="#fbbf24"/><rect x="190" y="214" width="10" height="22" rx="2" fill="#fbbf24"/><rect x="214" y="68" width="10" height="22" rx="2" fill="#fbbf24"/><rect x="214" y="214" width="10" height="22" rx="2" fill="#fbbf24"/><rect x="238" y="68" width="10" height="22" rx="2" fill="#fbbf24"/><rect x="238" y="214" width="10" height="22" rx="2" fill="#fbbf24"/><rect x="78" y="104" width="22" height="10" rx="2" fill="#fbbf24"/><rect x="280" y="104" width="22" height="10" rx="2" fill="#fbbf24"/><rect x="78" y="128" width="22" height="10" rx="2" fill="#fbbf24"/><rect x="280" y="128" width="22" height="10" rx="2" fill="#fbbf24"/><rect x="78" y="152" width="22" height="10" rx="2" fill="#fbbf24"/><rect x="280" y="152" width="22" height="10" rx="2" fill="#fbbf24"/><rect x="78" y="176" width="22" height="10" rx="2" fill="#fbbf24"/><rect x="280" y="176" width="22" height="10" rx="2" fill="#fbbf24"/>
+      <rect x="100" y="90" width="180" height="124" rx="12" fill="#132a1e" stroke="#34d399" stroke-width="2.5"/>
+      <rect x="128" y="116" width="124" height="72" rx="6" fill="#0b1d15" stroke="#34d399" stroke-opacity="0.55" stroke-width="1.2"/>
+      <text x="190" y="150" text-anchor="middle" fill="#34d399" font-family="Consolas,monospace" font-size="16" font-weight="700">MCU · IOT</text>
+      <text x="190" y="170" text-anchor="middle" fill="#94a3b8" font-family="Consolas,monospace" font-size="10">I2C · UART · MQTT</text>
+      <text x="190" y="276" text-anchor="middle" fill="#94a3b8" font-family="Consolas,monospace" font-size="11">EMBEDDED · TELEMETRY</text>
+    </g>
+
+    <rect x="0.75" y="0.75" width="1198.5" height="418.5" rx="20" fill="none" stroke="#1e293b" stroke-width="1.5"/>
+  </g>
+</svg>
